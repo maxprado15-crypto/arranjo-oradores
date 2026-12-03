@@ -1,0 +1,6 @@
+{
+ "versao": "1.9.7",
+ "code": 20,
+ "apk": "https://raw.githubusercontent.com/maxprado15-crypto/arranjo-oradores/main/android/arranjo-oradores.apk",
+ "notas": "Tutorial de boas-vindas com os principais recursos. No Android, a lista de oradores enviada pelo WhatsApp abre direto no app (Compartilhar › Arranjo de Oradores). Lista do mês com a nota (arranjo local). A cada atualização, o app mostra o que mudou."
+}
