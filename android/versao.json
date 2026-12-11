@@ -1,0 +1,6 @@
+{
+ "versao": "1.9.9",
+ "code": 22,
+ "apk": "https://github.com/maxprado15-crypto/arranjo-oradores/releases/download/v1.9.9/arranjo-oradores-1.9.9.apk",
+ "notas": "App Ajudante: a mensagem só sai do quadro quando o ajudante confirma que enviou; a mensagem vem assinada pelo ajudante (Servo coordenador de oradores); o botão Sair não apaga mais o acesso; o app atualiza os arranjos assim que fica online. Nova opção nas imagens: o esboço tem imagens, mas não usarei."
+}

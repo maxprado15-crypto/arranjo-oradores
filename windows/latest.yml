@@ -1,0 +1,8 @@
+version: 1.9.9
+files:
+  - url: https://github.com/maxprado15-crypto/arranjo-oradores/releases/download/v1.9.9/Arranjo-de-Oradores-1.9.9.exe
+    sha512: oZV8WxDLxu8vY/DReSmF0SuTIqDDJmyW9/HQdtz+3k3CCd3QkO8pfvz0ABKXnWaA2gQqtR/Nav8idcMXM6Incg==
+    size: 82084647
+path: https://github.com/maxprado15-crypto/arranjo-oradores/releases/download/v1.9.9/Arranjo-de-Oradores-1.9.9.exe
+sha512: oZV8WxDLxu8vY/DReSmF0SuTIqDDJmyW9/HQdtz+3k3CCd3QkO8pfvz0ABKXnWaA2gQqtR/Nav8idcMXM6Incg==
+releaseDate: '2026-12-10T22:39:05.070Z'
