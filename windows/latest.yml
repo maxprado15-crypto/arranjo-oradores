@@ -1,0 +1,8 @@
+version: 2.0.0
+files:
+  - url: https://github.com/maxprado15-crypto/arranjo-oradores/releases/download/v2.0.0/Arranjo-de-Oradores-2.0.0.exe
+    sha512: 6aX2k37lN6fQliT5E25VBOau5DZc2Ezb5fWm17hGKJvTImdwji8taoAxqvwgzFlxT6m9FP6M9Kh5FgPHPkzOVg==
+    size: 82089276
+path: https://github.com/maxprado15-crypto/arranjo-oradores/releases/download/v2.0.0/Arranjo-de-Oradores-2.0.0.exe
+sha512: 6aX2k37lN6fQliT5E25VBOau5DZc2Ezb5fWm17hGKJvTImdwji8taoAxqvwgzFlxT6m9FP6M9Kh5FgPHPkzOVg==
+releaseDate: '2026-12-11T14:17:27.888Z'
