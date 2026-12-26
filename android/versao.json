@@ -1,0 +1,6 @@
+{
+ "versao": "2.1.0",
+ "code": 24,
+ "apk": "https://github.com/maxprado15-crypto/arranjo-oradores/releases/download/v2.1.0/arranjo-oradores-2.1.0.apk",
+ "notas": "Rede entre coordenadores: congregações com arranjos entre si sincronizam a Programação (o que uma recebe aparece como Envia na outra) e as listas de temas dos oradores; convite e aviso aos dois coordenadores. Tema novo: peça ao orador um tema entre os de maior afinidade com o estudo de A Sentinela; o tema entra na lista dele também na outra congregação. Na ficha do orador: se aceita temas novos e com quantos dias de antecedência (padrão 45); com prazo menor, o pedido vai para aprovação do coordenador. Nossos oradores: marque quem sai e quem está em pausa em cada mês."
+}
